@@ -34,18 +34,18 @@ assets:
   - {seq: 11, filename: KR4d0171_011.yaml, hash: 'sha256:53aca1d93b439e9c948a73443c68e90df4c032d10f1a0cf8b0de1b4a791bc2f6'}
   - {seq: 12, filename: KR4d0171_012.yaml, hash: 'sha256:ecb2fe0660e77c86e0c1eabcbea2cdd37b42420a72f575b773cf1802cf4161d7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4d0171_000.markers.yaml, hash: 'sha256:850e8da4db20e9528c9b91c03ef181b9df6c8db84176bdc39ac85ed439367071'}
-  - {seq: 1, role: markers, filename: assets/KR4d0171_001.markers.yaml, hash: 'sha256:19079cf806bb76dc4b580a9ba8a66827d30ccdc7deef5f73e9e49ac3a03720e4'}
-  - {seq: 2, role: markers, filename: assets/KR4d0171_002.markers.yaml, hash: 'sha256:0c48b63d2cf4eac1c6ef6d828d0b044c4019d2becfd9486a373335b11b83dc0e'}
+  - {seq: 0, role: markers, filename: assets/KR4d0171_000.markers.yaml, hash: 'sha256:653302ae22848f141f63973ffafaaee9013207a6d8405f95eb2c200393e2182b'}
+  - {seq: 1, role: markers, filename: assets/KR4d0171_001.markers.yaml, hash: 'sha256:c29bc96ef5bfb39f9a818decb386afbeb9cedeed7a67b0e37fc3babae747d558'}
+  - {seq: 2, role: markers, filename: assets/KR4d0171_002.markers.yaml, hash: 'sha256:f7fc44dca4fc4bdd27b2ccc58a5f02d440b6407d02776e7444d4baba8fc616f2'}
   - {seq: 3, role: markers, filename: assets/KR4d0171_003.markers.yaml, hash: 'sha256:aad8b585d8af1a72dab956343dac263186439ebf5054b236aaa626ed9b150bf6'}
-  - {seq: 4, role: markers, filename: assets/KR4d0171_004.markers.yaml, hash: 'sha256:9ff3e35cb85bf3f6ae82dce0f3a7bbe7ef76133c365e7da7ba152284ed080a4d'}
-  - {seq: 5, role: markers, filename: assets/KR4d0171_005.markers.yaml, hash: 'sha256:5d684b7a27e3e36f7a21d9aced0820e11db9eff557105b52a3537e4c3e06810b'}
-  - {seq: 6, role: markers, filename: assets/KR4d0171_006.markers.yaml, hash: 'sha256:42274f1abc21fe2b9e8896cdc6a2dd43de787b471b6bb6445dcb745fc01497f9'}
+  - {seq: 4, role: markers, filename: assets/KR4d0171_004.markers.yaml, hash: 'sha256:fae96e18520df506cdbb16eb8a250023d36efb7c2d0d9b9a22d183b98450cf69'}
+  - {seq: 5, role: markers, filename: assets/KR4d0171_005.markers.yaml, hash: 'sha256:fa9e996133d96e98dde30f873441aaebab49bca340d4f82d3d9d0737db4e0c04'}
+  - {seq: 6, role: markers, filename: assets/KR4d0171_006.markers.yaml, hash: 'sha256:5d51a2b9ab4d9363ee046111b56ed07e13e6d4d0304ef5d6905ea3869014a795'}
   - {seq: 7, role: markers, filename: assets/KR4d0171_007.markers.yaml, hash: 'sha256:021b3c32ca5b4a862db93a990addd04366c308930d268415ffff6f38a62b65d0'}
   - {seq: 8, role: markers, filename: assets/KR4d0171_008.markers.yaml, hash: 'sha256:185fb291b8e2dc922d3cdc8cb3abb90b546ae8a7476a17a625331dea96308f0e'}
-  - {seq: 9, role: markers, filename: assets/KR4d0171_009.markers.yaml, hash: 'sha256:f60ebae02dd9e47f6d21a8d3b6a7e09d48f876066fd0256b6ace7f0193569278'}
-  - {seq: 10, role: markers, filename: assets/KR4d0171_010.markers.yaml, hash: 'sha256:39aeaa24e2b03c4fb350856dc372e9b142facc5b928ecd2fc43b0fc4d6a1a98d'}
-  - {seq: 11, role: markers, filename: assets/KR4d0171_011.markers.yaml, hash: 'sha256:8912453be83e48e2502b2616cc6bbcc087f2c769a1a9ad29b2add862b4994b6a'}
+  - {seq: 9, role: markers, filename: assets/KR4d0171_009.markers.yaml, hash: 'sha256:be2e73be281c3332544e58c52ba09b1184e4202217acbaa6464dab39fe296dae'}
+  - {seq: 10, role: markers, filename: assets/KR4d0171_010.markers.yaml, hash: 'sha256:cb52db8e0164fca7be66987b5f0d63d7531957beb9c741fbb3f8a696f4ab8c27'}
+  - {seq: 11, role: markers, filename: assets/KR4d0171_011.markers.yaml, hash: 'sha256:41f6f8bed719c11e05876c3f64b39dd73ee3354a5b1b112120a020dcab4701e0'}
   - {seq: 12, role: markers, filename: assets/KR4d0171_012.markers.yaml, hash: 'sha256:6060db53f6b1a3f68ea9d608e9068e6ae3d229bf0692c433612c4193e313a50e'}
 table_of_contents:
 - ref:
@@ -178,7 +178,7 @@ table_of_contents:
   label: juan 012
   type: section
   level: 1
-hash: sha256:02c44e35741d3a4bec4d6d1589fa70eb89c5f229dcae62eeb4973ab01246f654
+hash: sha256:89588dd42e68d9d8c4ac80f6e584894edaef1d5d736175df6e651123d7808798
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

@@ -236,6 +236,7 @@ markers:
       ', id: KR4d0171_krp_006-bkkkrnewl46}
   - {type: line-break, offset: 515, content: '', id: KR4d0171_SBCK_006-3a03}
   - {type: punctuation, offset: 523, content: (, id: KR4d0171_krp_006-bkkpn1}
+  - {type: voice, offset: 523, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 527, content: ), id: KR4d0171_krp_006-bkkpn2}
   - {type: 'kr:newline', offset: 527, content: '
 
@@ -985,6 +986,7 @@ markers:
       ', id: KR4d0171_krp_006-bkkkrnewl201}
   - {type: line-break, offset: 2327, content: '', id: KR4d0171_SBCK_006-10a04}
   - {type: punctuation, offset: 2335, content: (, id: KR4d0171_krp_006-bkkpn3}
+  - {type: voice, offset: 2335, length: 15, name: note, id: n2}
   - {type: variant, offset: 2336, length: 1, content: 畫, SBCK: 􅀞}
   - {type: punctuation, offset: 2342, content: /, id: KR4d0171_krp_006-bkkpn4}
   - {type: variant, offset: 2343, length: 1, content: 畫, SBCK: 􅀞}
@@ -1007,6 +1009,7 @@ markers:
   - {type: substitution, offset: 2378, original: 囬, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20168}}
   - {type: substitution, offset: 2379, original: 来, replacement: 來, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16500}}
   - {type: punctuation, offset: 2380, content: (, id: KR4d0171_krp_006-bkkpn6}
+  - {type: voice, offset: 2380, length: 36, name: note, id: n3}
   - {type: punctuation, offset: 2392, content: /, id: KR4d0171_krp_006-bkkpn7}
   - {type: variant, offset: 2400, length: 1, content: 龜, SBCK: 􅀛}
   - {type: punctuation, offset: 2404, content: ), id: KR4d0171_krp_006-bkkpn8}
@@ -1281,4 +1284,4 @@ markers:
 
       ', id: KR4d0171_krp_006-bkkkrnewl258}
   back: []
-hash: sha256:42274f1abc21fe2b9e8896cdc6a2dd43de787b471b6bb6445dcb745fc01497f9
+hash: sha256:5d51a2b9ab4d9363ee046111b56ed07e13e6d4d0304ef5d6905ea3869014a795
